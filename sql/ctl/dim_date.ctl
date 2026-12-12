@@ -1,0 +1,16 @@
+OPTIONS (SKIP=1, DIRECT=FALSE)
+LOAD DATA
+INFILE 'data/processed/dim_date.csv'
+TRUNCATE INTO TABLE DIM_DATE
+FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
+TRAILING NULLCOLS
+(
+    Date_Key     INTEGER EXTERNAL,
+    Full_Date    DATE "YYYY-MM-DD",
+    Day          INTEGER EXTERNAL,
+    Month        INTEGER EXTERNAL,
+    Month_Name   CHAR(15),
+    Quarter      INTEGER EXTERNAL,
+    Year         INTEGER EXTERNAL,
+    Day_Of_Week  CHAR(15)
+)
