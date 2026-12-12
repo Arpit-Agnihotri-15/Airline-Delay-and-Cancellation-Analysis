@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# Large / raw datasets (do not commit excessively large raw files)
+data/raw/*.csv
+data/raw/*.zip
+data/raw/*.parquet
+data/raw/*.gz
+!data/raw/README.md
+!data/raw/.gitkeep
+
+# Processed datasets above GitHub size limits (keep small sample or document generation)
+data/processed/*.csv
+data/processed/*.parquet
+!data/processed/.gitkeep
+
+# Oracle / Database credentials and logs
+*.ora
+wallet*/
+tnsnames.ora
+sqlnet.ora
+*.log
+*.bad
+*.dsc
+.env
+.env.*
+
+# Power BI temporary / backup files
+powerbi/*.tmp
+powerbi/~$*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
