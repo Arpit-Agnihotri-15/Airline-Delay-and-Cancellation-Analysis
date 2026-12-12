@@ -1,0 +1,349 @@
+Airport_Key,Airport_Code,Airport_Name,City,State
+1,ABE,Lehigh Valley International Airport,Allentown/Bethlehem/Easton,PA
+2,ABI,Abilene Regional Airport,Abilene,TX
+3,ABQ,Albuquerque International Sunport,Albuquerque,NM
+4,ABR,Aberdeen Regional Airport,Aberdeen,SD
+5,ABY,Southwest Georgia Regional Airport,Albany,GA
+6,ACK,Nantucket Memorial Airport,Nantucket,MA
+7,ACT,Waco Regional Airport,Waco,TX
+8,ACV,California Redwood Coast-Humboldt County Airport,Arcata/Eureka,CA
+9,ACY,Atlantic City International Airport,Atlantic City,NJ
+10,ADK,Adak Airport,Adak Island,AK
+11,ADQ,Kodiak Airport,Kodiak,AK
+12,AEX,Alexandria International Airport,Alexandria,LA
+13,AGS,Augusta Regional At Bush Field,Augusta,GA
+14,AKN,King Salmon Airport,King Salmon,AK
+15,ALB,Albany International Airport,Albany,NY
+16,ALW,Walla Walla Regional Airport,Walla Walla,WA
+17,AMA,Rick Husband Amarillo International Airport,Amarillo,TX
+18,ANC,Ted Stevens Anchorage International Airport,Anchorage,AK
+19,APN,Alpena County Regional Airport,Alpena,MI
+20,ASE,Aspen-Pitkin County Airport (Sardy Field),Aspen,CO
+21,ATL,Hartsfield Jackson Atlanta International Airport,Atlanta,GA
+22,ATW,Appleton International Airport,Appleton,WI
+23,AUS,Austin Bergstrom International Airport,Austin,TX
+24,AVL,Asheville Regional Airport,Asheville,NC
+25,AVP,Wilkes-Barre/Scranton International Airport,Scranton/Wilkes-Barre,PA
+26,AZA,Mesa Gateway Airport,Phoenix,AZ
+27,AZO,Kalamazoo/Battle Creek International Airport,Kalamazoo,MI
+28,BDL,Bradley International Airport,Hartford,CT
+29,BET,Bethel Airport,Bethel,AK
+30,BFF,Western Neb. Rgnl/William B. Heilig Airport,Scottsbluff,NE
+31,BFL,Meadows Field,Bakersfield,CA
+32,BGM,Greater Binghamton/Edwin A Link field,Binghamton,NY
+33,BGR,Bangor International Airport,Bangor,ME
+34,BHM,Birmingham-Shuttlesworth International Airport,Birmingham,AL
+35,BIH,Eastern Sierra Regional Airport,Bishop,CA
+36,BIL,Billings Logan International Airport,Billings,MT
+37,BIS,Bismarck Municipal Airport,Bismarck/Mandan,ND
+38,BJI,Bemidji Regional Airport,Bemidji,MN
+39,BLI,Bellingham International Airport,Bellingham,WA
+40,BLV,Scott AFB/Midamerica Airport,Belleville,IL
+41,BMI,Central Illinois Regional Airport at Bloomington-Normal,Bloomington/Normal,IL
+42,BNA,Nashville International Airport,Nashville,TN
+43,BOI,Boise Air Terminal/Gowen Field,Boise,ID
+44,BOS,Boston Logan International Airport,Boston,MA
+45,BPT,Jack Brooks Regional Airport,Beaumont/Port Arthur,TX
+46,BQK,Brunswick Golden Isles Airport,Brunswick,GA
+47,BQN,Rafael Hernández International Airport,Aguadilla,PR
+48,BRD,Brainerd Lakes Regional Airport,Brainerd,MN
+49,BRO,Brownsville South Padre Island International Airport,Brownsville,TX
+50,BRW,Wiley Post Will Rogers Memorial Airport,Barrow,AK
+51,BTM,Bert Mooney Airport,Butte,MT
+52,BTR,Baton Rouge Metropolitan Airport,Baton Rouge,LA
+53,BTV,Patrick Leahy Burlington International Airport,Burlington,VT
+54,BUF,Buffalo Niagara International Airport,Buffalo,NY
+55,BUR,Hollywood Burbank/Bob Hope Airport,Burbank,CA
+56,BWI,Baltimore/Washington International Thurgood Marshall Airport,Baltimore,MD
+57,BZN,Bozeman Yellowstone International Airport,Bozeman,MT
+58,CAE,Columbia Metropolitan Airport,Columbia,SC
+59,CAK,Akron Canton Regional Airport,Akron,OH
+60,CDC,Cedar City Regional Airport,Cedar City,UT
+61,CDV,Merle K (Mudhole) Smith Airport,Cordova,AK
+62,CHA,Chattanooga Metropolitan Airport (Lovell Field),Chattanooga,TN
+63,CHO,Charlottesville Albemarle Airport,Charlottesville,VA
+64,CHS,Charleston International Airport,Charleston,SC
+65,CID,The Eastern Iowa Airport,Cedar Rapids/Iowa City,IA
+66,CIU,Chippewa County International Airport,Sault Ste. Marie,MI
+67,CKB,North Central West Virginia Airport,Clarksburg/Fairmont,WV
+68,CLE,Cleveland Hopkins International Airport,Cleveland,OH
+69,CLL,Easterwood Field,College Station/Bryan,TX
+70,CLT,Charlotte Douglas International Airport,Charlotte,NC
+71,CMH,John Glenn Columbus International Airport,Columbus,OH
+72,CMI,University of Illinois Willard Airport,Champaign/Urbana,IL
+73,CMX,Houghton County Memorial Airport,Hancock/Houghton,MI
+74,CNY,Canyonlands Regional Airport,Moab,UT
+75,COD,Yellowstone Regional Airport,Cody,WY
+76,COS,Colorado Springs Airport,Colorado Springs,CO
+77,COU,Columbia Regional Airport,Columbia,MO
+78,CPR,Casper-Natrona County International Airport,Casper,WY
+79,CRP,Corpus Christi International Airport,Corpus Christi,TX
+80,CRW,Yeager Airport,Charleston/Dunbar,WV
+81,CSG,Columbus Airport,Columbus,GA
+82,CVG,Cincinnati Northern Kentucky International Airport,Cincinnati,KY
+83,CWA,Central Wisconsin Airport,Mosinee,WI
+84,CYS,Cheyenne Regional Jerry Olson Field,Cheyenne,WY
+85,DAB,Daytona Beach International Airport,Daytona Beach,FL
+86,DAL,Dallas Love Field,Dallas,TX
+87,DAY,James M. Cox Dayton International Airport,Dayton,OH
+88,DCA,Ronald Reagan Washington National Airport,Washington,VA
+89,DDC,Dodge City Regional Airport,Dodge City,KS
+90,DEC,Decatur Airport,Decatur,IL
+91,DEN,Denver International Airport,Denver,CO
+92,DFW,Dallas Fort Worth International Airport,Dallas/Fort Worth,TX
+93,DHN,Dothan Regional Airport,Dothan,AL
+94,DIK,Dickinson Theodore Roosevelt Regional Airport,Dickinson,ND
+95,DLG,Dillingham Airport,Dillingham,AK
+96,DLH,Duluth International Airport,Duluth,MN
+97,DRO,Durango La Plata County Airport,Durango,CO
+98,DSM,Des Moines International Airport,Des Moines,IA
+99,DTW,Detroit Metropolitan Wayne County Airport,Detroit,MI
+100,DVL,Devils Lake Regional Airport,Devils Lake,ND
+101,EAR,Kearney Regional Airport,Kearney,NE
+102,EAU,Chippewa Valley Regional Airport,Eau Claire,WI
+103,ECP,Northwest Florida Beaches International Airport,Panama City,FL
+104,EGE,Eagle County Regional Airport,Eagle,CO
+105,EKO,Elko Regional Airport,Elko,NV
+106,ELM,Elmira Corning Regional Airport,Elmira/Corning,NY
+107,ELP,El Paso International Airport,El Paso,TX
+108,ESC,Delta County Airport,Escanaba,MI
+109,EUG,Eugene Airport,Eugene,OR
+110,EVV,Evansville Regional Airport,Evansville,IN
+111,EWN,Coastal Carolina Regional Airport,New Bern/Morehead/Beaufort,NC
+112,EWR,Newark Liberty International Airport,Newark,NJ
+113,EYW,Key West International Airport,Key West,FL
+114,FAI,Fairbanks International Airport,Fairbanks,AK
+115,FAR,Hector International Airport,Fargo,ND
+116,FAT,Fresno Yosemite International Airport,Fresno,CA
+117,FAY,Fayetteville Regional Airport - Grannis Field,Fayetteville,NC
+118,FCA,Glacier Park International Airport,Kalispell,MT
+119,FLG,Flagstaff Pulliam Airport,Flagstaff,AZ
+120,FLL,Fort Lauderdale Hollywood International Airport,Fort Lauderdale,FL
+121,FNT,Bishop International Airport,Flint,MI
+122,FOD,Fort Dodge Regional Airport,Fort Dodge,IA
+123,FSD,Sioux Falls Regional Airport,Sioux Falls,SD
+124,FSM,Fort Smith Regional Airport,Fort Smith,AR
+125,FWA,Fort Wayne International Airport,Fort Wayne,IN
+126,GCC,Northeast Wyoming Regional Airport,Gillette,WY
+127,GCK,Garden City Regional Airport,Garden City,KS
+128,GEG,Spokane International Airport,Spokane,WA
+129,GFK,Grand Forks International Airport,Grand Forks,ND
+130,GGG,East Texas Regional Airport,Longview,TX
+131,GJT,Grand Junction Regional Airport,Grand Junction,CO
+132,GNV,Gainesville Regional Airport,Gainesville,FL
+133,GPT,Gulfport Biloxi International Airport,Gulfport/Biloxi,MS
+134,GRB,Austin Straubel International Airport,Green Bay,WI
+135,GRI,Central Nebraska Regional Airport,Grand Island,NE
+136,GRK,Killeen Regional Airport / Robert Gray Army Airfield,Killeen,TX
+137,GRR,Gerald R. Ford International Airport,Grand Rapids,MI
+138,GSO,Piedmont Triad International Airport,Greensboro/High Point,NC
+139,GSP,Greenville-Spartanburg International Airport,Greer,SC
+140,GST,Gustavus Airport,Gustavus,AK
+141,GTF,Great Falls International Airport,Great Falls,MT
+142,GTR,Golden Triangle Regional Airport,Columbus,MS
+143,GUC,Gunnison Crested Butte Regional Airport,Gunnison,CO
+144,GUM,Antonio B. Won Pat International Airport,Guam,TT
+145,HDN,Yampa Valley Airport,Hayden,CO
+146,HGR,Hagerstown Regional Richard A Henson Field,Hagerstown,MD
+147,HHH,Hilton Head Airport,Hilton Head,SC
+148,HIB,Range Regional Airport,Hibbing,MN
+149,HLN,Helena Regional Airport,Helena,MT
+150,HNL,Daniel K. Inouye International Airport,Honolulu,HI
+151,HOB,Lea County Regional Airport,Hobbs,NM
+152,HOU,William P. Hobby Airport,Houston,TX
+153,HPN,Westchester County Airport,White Plains,NY
+154,HRL,Valley International Airport,Harlingen/San Benito,TX
+155,HSV,Huntsville International Airport,Huntsville,AL
+156,HTS,Tri-State Airport / Milton J. Ferguson Field,Ashland,WV
+157,HYA,Cape Cod Gateway Airport,Hyannis,MA
+158,HYS,Hays Regional Airport,Hays,KS
+159,IAD,Washington Dulles International Airport,Washington,VA
+160,IAG,Niagara Falls International Airport,Niagara Falls,NY
+161,IAH,George Bush Intercontinental Airport,Houston,TX
+162,ICT,Wichita Dwight D. Eisenhower National Airport,Wichita,KS
+163,IDA,Idaho Falls Regional Airport,Idaho Falls,ID
+164,ILM,Wilmington International Airport,Wilmington,NC
+165,IMT,Ford Airport,Iron Mountain/Kingsfd,MI
+166,IND,Indianapolis International Airport,Indianapolis,IN
+167,INL,Falls International Airport,International Falls,MN
+168,ISP,Long Island MacArthur Airport,Islip,NY
+169,ITH,Ithaca Tompkins Regional Airport,Ithaca/Cortland,NY
+170,ITO,Hilo International Airport,Hilo,HI
+171,JAC,Jackson Hole Airport,Jackson,WY
+172,JAN,Jackson-Medgar Wiley Evers International Airport,Jackson/Vicksburg,MS
+173,JAX,Jacksonville International Airport,Jacksonville,FL
+174,JFK,John F. Kennedy International Airport,New York,NY
+175,JLN,Joplin Regional Airport,Joplin,MO
+176,JMS,Jamestown Regional Airport,Jamestown,ND
+177,JNU,Juneau International Airport,Juneau,AK
+178,JST,John Murtha Johnstown Cambria County Airport,Johnstown,PA
+179,KOA,Ellison Onizuka Kona International Airport at Keāhole,Kona,HI
+180,KTN,Ketchikan International Airport,Ketchikan,AK
+181,LAN,Capital Region International Airport,Lansing,MI
+182,LAR,Laramie Regional Airport,Laramie,WY
+183,LAS,Harry Reid International Airport,Las Vegas,NV
+184,LAW,Lawton Fort Sill Regional Airport,Lawton/Fort Sill,OK
+185,LAX,Los Angeles International Airport,Los Angeles,CA
+186,LBB,Lubbock Preston Smith International Airport,Lubbock,TX
+187,LBE,Arnold Palmer Regional Airport,Latrobe,PA
+188,LBF,North Platte Regional Airport Lee Bird Field,North Platte,NE
+189,LBL,Liberal Mid-America Regional Airport,Liberal,KS
+190,LCH,Lake Charles Regional Airport,Lake Charles,LA
+191,LCK,Rickenbacker International Airport,Columbus,OH
+192,LEX,Blue Grass Airport,Lexington,KY
+193,LFT,Lafayette Regional Airport,Lafayette,LA
+194,LGA,LaGuardia Airport,New York,NY
+195,LGB,Long Beach International Airport,Long Beach,CA
+196,LIH,Lihue Airport,Lihue,HI
+197,LIT,Bill & Hillary Clinton National Airport/Adams Field,Little Rock,AR
+198,LNK,Lincoln Airport,Lincoln,NE
+199,LRD,Laredo International Airport,Laredo,TX
+200,LSE,La Crosse Regional Airport,La Crosse,WI
+201,LWS,Lewiston Nez Perce County Airport,Lewiston,ID
+202,MAF,Midland International Air and Space Port,Midland/Odessa,TX
+203,MBS,MBS International Airport,Saginaw/Bay City/Midland,MI
+204,MCI,Kansas City International Airport,Kansas City,MO
+205,MCO,Orlando International Airport,Orlando,FL
+206,MCW,Mason City Municipal Airport,Mason City,IA
+207,MDT,Harrisburg International Airport,Harrisburg,PA
+208,MDW,Chicago Midway International Airport,Chicago,IL
+209,MEI,Key Field / Meridian Regional Airport,Meridian,MS
+210,MEM,Frederick W. Smith International Airport,Memphis,TN
+211,MFE,McAllen Miller International Airport,Mission/McAllen/Edinburg,TX
+212,MFR,Rogue Valley International-Medford Airport,Medford,OR
+213,MGM,Montgomery Regional (Dannelly Field) Airport,Montgomery,AL
+214,MGW,Morgantown Municipal Airport Walter L. (Bill) Hart Field,Morgantown,WV
+215,MHK,Manhattan Regional Airport,Manhattan/Ft. Riley,KS
+216,MHT,Manchester-Boston Regional Airport,Manchester,NH
+217,MIA,Miami International Airport,Miami,FL
+218,MKE,General Mitchell International Airport,Milwaukee,WI
+219,MLB,Melbourne Orlando International Airport,Melbourne,FL
+220,MLI,Quad City International Airport,Moline,IL
+221,MLU,Monroe Regional Airport,Monroe,LA
+222,MOB,Mobile Regional Airport,Mobile,AL
+223,MOT,Minot International Airport,Minot,ND
+224,MQT,Marquette Sawyer Regional Airport,Marquette,MI
+225,MRY,Monterey Regional Airport,Monterey,CA
+226,MSN,Dane County Regional Truax Field,Madison,WI
+227,MSO,Missoula Montana Airport,Missoula,MT
+228,MSP,Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field,Minneapolis,MN
+229,MSY,Louis Armstrong New Orleans International Airport,New Orleans,LA
+230,MTJ,Montrose Regional Airport,Montrose/Delta,CO
+231,MVY,Martha's Vineyard Airport,Martha's Vineyard,MA
+232,MYR,Myrtle Beach International Airport,Myrtle Beach,SC
+233,OAJ,Albert J Ellis Airport,Jacksonville/Camp Lejeune,NC
+234,OAK,Oakland San Francisco Bay Airport,Oakland,CA
+235,OGG,Kahului International Airport,Kahului,HI
+236,OKC,OKC Will Rogers World Airport,Oklahoma City,OK
+237,OMA,Eppley Airfield,Omaha,NE
+238,OME,Nome Airport,Nome,AK
+239,ONT,Ontario International Airport,Ontario,CA
+240,ORD,Chicago O'Hare International Airport,Chicago,IL
+241,ORF,Norfolk International Airport,Norfolk,VA
+242,ORH,Worcester Regional Airport,Worcester,MA
+243,OTH,Southwest Oregon Regional Airport,North Bend/Coos Bay,OR
+244,OTZ,Ralph Wien Memorial Airport,Kotzebue,AK
+245,PAE,Seattle Paine Field International Airport,Everett,WA
+246,PBG,Plattsburgh International Airport,Plattsburgh,NY
+247,PBI,West Palm Beach/Palm Beach (PBI) Airport,West Palm Beach/Palm Beach,FL
+248,PDX,Portland International Airport,Portland,OR
+249,PGD,Punta Gorda Airport,Punta Gorda,FL
+250,PHL,Philadelphia International Airport,Philadelphia,PA
+251,PHX,Phoenix Sky Harbor International Airport,Phoenix,AZ
+252,PIA,General Wayne A. Downing Peoria International Airport,Peoria,IL
+253,PIB,Hattiesburg Laurel Regional Airport,Hattiesburg/Laurel,MS
+254,PIE,St. Petersburg Clearwater International Airport,St. Petersburg,FL
+255,PIH,Pocatello Regional Airport,Pocatello,ID
+256,PIT,Pittsburgh International Airport,Pittsburgh,PA
+257,PLN,Pellston Regional Airport of Emmet County Airport,Pellston,MI
+258,PNS,Pensacola International Airport,Pensacola,FL
+259,PPG,Pago Pago International Airport,Pago Pago,TT
+260,PQI,Presque Isle International Airport,Presque Isle/Houlton,ME
+261,PRC,Prescott Regional Airport - Ernest A. Love Field,Prescott,AZ
+262,PSC,Tri Cities Airport,Pasco/Kennewick/Richland,WA
+263,PSE,Mercedita International Airport,Ponce,PR
+264,PSG,Petersburg James A Johnson Airport,Petersburg,AK
+265,PSM,Portsmouth International Airport at Pease,Portsmouth,NH
+266,PSP,Palm Springs International Airport,Palm Springs,CA
+267,PVD,Rhode Island T. F. Green International Airport,Providence,RI
+268,PVU,Provo Municipal Airport,Provo,UT
+269,PWM,Portland International Jetport,Portland,ME
+270,RAP,Rapid City Regional Airport,Rapid City,SD
+271,RDD,Redding Municipal Airport,Redding,CA
+272,RDM,Roberts Field,Bend/Redmond,OR
+273,RDU,Raleigh-Durham International Airport,Raleigh/Durham,NC
+274,RFD,Chicago Rockford International Airport,Rockford,IL
+275,RHI,Rhinelander Oneida County Airport,Rhinelander,WI
+276,RIC,Richmond International Airport,Richmond,VA
+277,RIW,Central Wyoming Regional Airport,Riverton/Lander,WY
+278,RKS,Southwest Wyoming Regional Airport,Rock Springs,WY
+279,RNO,Reno Tahoe International Airport,Reno,NV
+280,ROA,Roanoke–Blacksburg Regional Airport,Roanoke,VA
+281,ROC,Frederick Douglass Greater Rochester International Airport,Rochester,NY
+282,ROW,Roswell Air Center Airport,Roswell,NM
+283,RST,Rochester International Airport,Rochester,MN
+284,RSW,Southwest Florida International Airport,Fort Myers,FL
+285,SAF,Santa Fe Municipal Airport,Santa Fe,NM
+286,SAN,San Diego International Airport,San Diego,CA
+287,SAT,San Antonio International Airport,San Antonio,TX
+288,SAV,Savannah Hilton Head International Airport,Savannah,GA
+289,SBA,Santa Barbara Municipal Airport,Santa Barbara,CA
+290,SBN,South Bend International Airport,South Bend,IN
+291,SBP,San Luis County Regional Airport,San Luis Obispo,CA
+292,SCC,Deadhorse Airport,Deadhorse,AK
+293,SCE,State College Regional Airport,State College,PA
+294,SCK,Stockton Metropolitan Airport,Stockton,CA
+295,SDF,Louisville Muhammad Ali International Airport,Louisville,KY
+296,SEA,Seattle–Tacoma International Airport,Seattle,WA
+297,SFB,Orlando Sanford International Airport,Sanford,FL
+298,SFO,San Francisco International Airport,San Francisco,CA
+299,SGF,Springfield Branson National Airport,Springfield,MO
+300,SGU,St George Regional Airport,St. George,UT
+301,SHR,Sheridan County Airport,Sheridan,WY
+302,SHV,Shreveport Regional Airport,Shreveport,LA
+303,SIT,Sitka Rocky Gutierrez Airport,Sitka,AK
+304,SJC,Mineta San Jose International Airport,San Jose,CA
+305,SJT,San Angelo Regional Mathis Field,San Angelo,TX
+306,SJU,Luis Munoz Marin International Airport,San Juan,PR
+307,SLC,Salt Lake City International Airport,Salt Lake City,UT
+308,SLN,Salina Municipal Airport,Salina,KS
+309,SMF,Sacramento International Airport,Sacramento,CA
+310,SMX,Santa Maria Public Airport Captain G Allan Hancock Field,Santa Maria,CA
+311,SNA,John Wayne Orange County International Airport,Santa Ana,CA
+312,SPI,Abraham Lincoln Capital Airport,Springfield,IL
+313,SPN,Saipan International Airport,Saipan,TT
+314,SPS,Wichita Falls Municipal Airport / Sheppard Air Force Base,Wichita Falls,TX
+315,SRQ,Sarasota Bradenton International Airport,Sarasota/Bradenton,FL
+316,STC,Saint Cloud Regional Airport,St. Cloud,MN
+317,STL,St. Louis Lambert International Airport,St. Louis,MO
+318,STS,Charles M. Schulz Sonoma County Airport,Santa Rosa,CA
+319,STT,Cyril E. King Airport,Charlotte Amalie,VI
+320,STX,Henry E. Rohlsen Airport,Christiansted,VI
+321,SUN,Friedman Memorial Airport,Sun Valley/Hailey/Ketchum,ID
+322,SUX,Sioux Gateway Airport / Brigadier General Bud Day Field,Sioux City,IA
+323,SWF,New York Stewart International Airport,Newburgh/Poughkeepsie,NY
+324,SWO,Stillwater Regional Airport,Stillwater,OK
+325,SYR,Syracuse Hancock International Airport,Syracuse,NY
+326,TLH,Tallahassee International Airport,Tallahassee,FL
+327,TOL,Eugene F. Kranz Toledo Express Airport,Toledo,OH
+328,TPA,Tampa International Airport,Tampa,FL
+329,TRI,Tri-Cities Regional TN/VA Airport,Bristol/Johnson City/Kingsport,TN
+330,TTN,Trenton Mercer Airport,Trenton,NJ
+331,TUL,Tulsa International Airport,Tulsa,OK
+332,TUS,Tucson International Airport,Tucson,AZ
+333,TVC,Cherry Capital Airport,Traverse City,MI
+334,TWF,Joslin Field Magic Valley Regional Airport,Twin Falls,ID
+335,TXK,Texarkana Regional Airport (Webb Field),Texarkana,AR
+336,TYR,Tyler Pounds Regional Airport,Tyler,TX
+337,TYS,McGhee Tyson Airport,Knoxville,TN
+338,USA,Concord-Padgett Regional Airport,Concord,NC
+339,VCT,Victoria Regional Airport,Victoria,TX
+340,VEL,Vernal Regional Airport,Vernal,UT
+341,VLD,Valdosta Regional Airport,Valdosta,GA
+342,VPS,Destin-Fort Walton Beach Airport,Valparaiso,FL
+343,WRG,Wrangell Airport,Wrangell,AK
+344,WYS,Yellowstone Airport,West Yellowstone,MT
+345,XNA,Northwest Arkansas National Airport,Fayetteville,AR
+346,XWA,Williston Basin International Airport,Williston,ND
+347,YAK,Yakutat Airport,Yakutat,AK
+348,YUM,Yuma International Airport / Marine Corps Air Station Yuma,Yuma,AZ
